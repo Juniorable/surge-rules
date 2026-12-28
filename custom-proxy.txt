@@ -1,0 +1,2 @@
+# My Custom Proxy List
+.example.com
